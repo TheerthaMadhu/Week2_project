@@ -1,0 +1,86 @@
+TEST CASE 1
+
+Input
+
+Name: Priya
+Marks: 95
+
+Expected Output
+
+Grade: A
+
+--------------------------------
+
+TEST CASE 2
+
+Input
+
+Name: Rahul
+Marks: 84
+
+Expected Output
+
+Grade: B
+
+--------------------------------
+
+TEST CASE 3
+
+Input
+
+Name: Anu
+Marks: 72
+
+Expected Output
+
+Grade: C
+
+--------------------------------
+
+TEST CASE 4
+
+Input
+
+Name: Arun
+Marks: 66
+
+Expected Output
+
+Grade: D
+
+--------------------------------
+
+TEST CASE 5
+
+Input
+
+Name: Manu
+Marks: 45
+
+Expected Output
+
+Grade: F
+
+--------------------------------
+
+TEST CASE 6
+
+Input
+
+Marks: 120
+
+Expected Output
+
+Marks must be between 0 and 100.
+
+--------------------------------
+
+TEST CASE 7
+
+Input
+
+Marks: abc
+
+Expected Output
+
+Please enter numbers only.
